@@ -72,3 +72,33 @@ To confirm the DBM Timer fix is working:
 ## Upstream Documentation
 
 Official WeakAuras Wiki: https://github.com/WeakAuras/WeakAuras2/wiki
+
+---
+
+## Also for WoW 3.3.5a
+
+| Project | What it does |
+|---|---|
+| [WowClient64](https://github.com/suprepupre/64-Releases) | Native 64-bit WoW 3.3.5a client with Native Vulkan, D3D11, D3D9, built-in updater, and engine optimizations |
+| [wow_optimize](https://github.com/suprepupre/wow-optimize) | Engine-level optimization DLL - allocator, Lua VM, timers, file I/O, frame-time benchmark |
+| [LuaBoost](https://github.com/suprepupre/LuaBoost) | Addon-side GC control, loading-screen helpers, shared APIs for addon authors |
+| [WA_SafeGuard](https://github.com/suprepupre/WA_SafeGuard) | Backs up WeakAuras so a forced disconnect cannot wipe your auras |
+| [DefileAlert](https://github.com/suprepupre/DefileAlert) | Instant Defile target callout for the Lich King encounter |
+
+---
+
+## Support
+
+If you find these projects useful and want to support development:
+
+- **Boosty:** https://boosty.to/suprematistwow/donate
+
+| Currency | Network | Address |
+|---|---|---|
+| **BTC** | Bitcoin | `bc1qxjf9xlsmewpxmqv5dpusrx8s4552cpqztzvu97` |
+| **USDT** | TRC20 (Tron) | `TE9QmGm32cRG5uTbLEgKQUD7qJGUqhgVyi` |
+| **USDT** | Arbitrum One | `0xc044323E1945E7962E73ADc1eC982dde2D6A1D36` |
+| **ETH** | ERC20 (Ethereum) | `0xc044323E1945E7962E73ADc1eC982dde2D6A1D36` |
+| **BNB** | BEP20 (BNB Smart Chain) | `0xc044323E1945E7962E73ADc1eC982dde2D6A1D36` |
+
+> Double-check the selected network before sending.
